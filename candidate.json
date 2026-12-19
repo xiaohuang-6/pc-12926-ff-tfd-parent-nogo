@@ -1,0 +1,67 @@
+{
+  "problem_id": "PC-12926",
+  "title": "Clustering obstruction for frustration-free quasi-local parents of 2D thermofield doubles",
+  "claim_type": "partial_result",
+  "addresses_open_part": "Does ordinary short-range clustering alone suffice? (Answered in the negative for all frustration-free rapidly decaying quasi-local parents, with unique or uniformly bounded-degeneracy ground space.)",
+  "result_summary": "Constructs an explicit 2D nearest-neighbor ferromagnetic Ising family on Lambda_N = {-N..N}^2 (J=1, boundary fields h_v in {0,1} implementing Alexander's eta^{k,0} free-corner BC with k=floor(2N/5), fixed beta=50) and gives a self-contained proof that: (1) rho_N satisfies uniform exponential clustering with rate 28 (and |TFD_N> clusters exponentially for all local doubled-lattice observables); (2) the single-site heat-bath parent satisfies lambda_2(H_N^{HB}) <= exp(220 - 46N) for all N >= 10; (3) by a Quantum Dominance Lemma and Efron-Stein Poincare comparison, every frustration-free rapidly decaying quasi-local quantum parent K_N = sum_X k_X (k_X >= 0, K_N|TFD_N>=0, sum_{X ni v, diam_inf(X)=r} ||k_X|| <= C_0 (r+1)^{-alpha} with alpha > 5, covering finite-range, exponential, stretched-exponential, and power-law decay) has lambda_2(K_N) -> 0 without assuming symmetry, commutativity, detailed balance, or preservation of the matched subspace; (4) M = ceil(log_2(D_0+1)) decoupled copies extend the no-go to any uniformly bounded ground-space degeneracy D_0.",
+  "scope_limitations": [
+    "Rules out all frustration-free parents (k_X >= 0, k_X|TFD_N> = 0); does not rule out non-frustration-free quasi-local parents.",
+    "Uses bounded boundary fields h_v in {0,1} (not translation-invariant / periodic boundary conditions)."
+  ],
+  "prior_issue_check": {
+    "repo": "OpenRSI-Foundation/physics-commons",
+    "matching_issues": [
+      {
+        "issue": 3026,
+        "status": "closed",
+        "labels": ["no-checker", "not-accepted", "type:solution"],
+        "notes": "Claimed full solution allowing unbounded degeneracy d^{2L^2 - 2 sqrt(L)}; rejected as not addressing unique/bounded-degeneracy parents or ordinary clustering."
+      },
+      {
+        "issue": 1934,
+        "status": "unrelated",
+        "notes": "Matches PC-90096; substring 12926 appears only in a qubit-support list."
+      }
+    ],
+    "accepted_submission_exists": false
+  },
+  "sources_opened": [
+    "https://arxiv.org/html/2405.02390",
+    "https://arxiv.org/html/2611.17433v2",
+    "https://arxiv.org/html/2605.00088",
+    "https://arxiv.org/abs/2403.12691",
+    "https://arxiv.org/e-print/math/0008216",
+    "https://arxiv.org/abs/0905.3040",
+    "https://arxiv.org/abs/1506.08883"
+  ],
+  "files": [
+    "README.md",
+    "proof.md",
+    "verify.py",
+    "check_output.txt",
+    "log.md",
+    "candidate.json"
+  ],
+  "verification": {
+    "command": "python3 -B verify.py",
+    "exit_code": 0,
+    "status": "PASS",
+    "libraries": ["numpy", "scipy", "flint.arb", "decimal"],
+    "key_verified_bounds": {
+      "beta": 50,
+      "k_rule": "floor(2N/5)",
+      "thm1_cov_decay_rate": 28,
+      "thm2_gap_upper_N10_log10": -104.23,
+      "thm2_gap_upper_N100_log10": -1902.21,
+      "thm3_finite_range_r1_N41_log10": -28.66,
+      "thm3_exp_ql_mu1_C1_N30000_log10": -10.12,
+      "thm3_powerlaw_alpha6_C1_N1e10_log10": -2.6,
+      "comb_N1_exhaustive_configs": 512,
+      "comb_swap_pairs_checked": 262144,
+      "comb_adv_checked": 27,
+      "comb_rand_partial_in_D_checked": 61,
+      "dominance_max_ratio": 0.297304,
+      "poincare_max_normalized_ratio": 0.01154738
+    }
+  }
+}

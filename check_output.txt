@@ -1,0 +1,166 @@
+=== Certified Analytic Constants (flint.arb + Decimal ROUND_FLOOR/ROUND_CEILING) ===
+{
+  "beta": 50,
+  "ln2_interval": [
+    "0.69314718055994530941",
+    "0.69314718055994530941"
+  ],
+  "ln3_interval": [
+    "1.09861228866810969139",
+    "1.09861228866810969139"
+  ],
+  "thm1_g2_lower": "2.51074765912494",
+  "thm1_gprime_lower": "5.30971397932323",
+  "thm1_decay_exponent": 28,
+  "thm2_exp_small_ell_upper": "-47.912693221765",
+  "thm2_exp_small_ell_with_S_upper": "-45.694622243973",
+  "thm2_exp_large_ell_rate_upper": "-70.841116916640",
+  "thm2_min_int_beta_for_coeff_lt_neg1": 31,
+  "thm2_bounds": {
+    "10": "10^(-104.23)",
+    "20": "10^(-304.01)",
+    "50": "10^(-903.33)",
+    "100": "10^(-1902.21)",
+    "1000": "10^(-19882.00)"
+  },
+  "thm3_finite_range": {
+    "r0=1": {
+      "N_below_1": 41,
+      "bound_at_N_below_1": "10^(-28.66)",
+      "N_below_1e-1000": 141
+    },
+    "r0=2": {
+      "N_below_1": 85,
+      "bound_at_N_below_1": "10^(-39.09)",
+      "N_below_1e-1000": 185
+    },
+    "r0=3": {
+      "N_below_1": 145,
+      "bound_at_N_below_1": "10^(-21.71)",
+      "N_below_1e-1000": 245
+    }
+  },
+  "thm3_exp_ql_mu1_C1": {
+    "20000": {
+      "r_star": 43,
+      "tail_log10_upper": -9.6,
+      "bulk_log10_upper": -63137.43,
+      "total_upper_log10": -9.6
+    },
+    "30000": {
+      "r_star": 45,
+      "tail_log10_upper": -10.12,
+      "bulk_log10_upper": -231643.69,
+      "total_upper_log10": -10.12
+    },
+    "50000": {
+      "r_star": 47,
+      "tail_log10_upper": -10.55,
+      "bulk_log10_upper": -598535.67,
+      "total_upper_log10": -10.55
+    },
+    "100000": {
+      "r_star": 49,
+      "tail_log10_upper": -10.81,
+      "bulk_log10_upper": -1563364.29,
+      "total_upper_log10": -10.81
+    }
+  },
+  "thm3_exp_ql_rcube_N1e5_log10": -9.51,
+  "thm3_powerlaw_alpha6_C1": {
+    "100000000": {
+      "r_star": 3981,
+      "total_upper_log10": 756771085.46
+    },
+    "10000000000": {
+      "r_star": 31622,
+      "total_upper_log10": -2.6
+    },
+    "1000000000000": {
+      "r_star": 251188,
+      "total_upper_log10": -3.1
+    }
+  }
+}
+
+=== Combinatorial & Flip-Map Verification ===
+{
+  "N1_exhaustive_configs": 512,
+  "N1_connected_subsets_checked": 218,
+  "N1_in_D_checked": 241,
+  "N1_partial_in_D": 193,
+  "adv_flipmap_bfs_saddle_checked": 27,
+  "rand_partial_in_D_checked": 61,
+  "min_saddle_slack_above_2Nmkm2": 2,
+  "peierls_sets_checked": 324,
+  "min_peierls_ratio_minus_third": 0.333333
+}
+
+=== Exact 2-Copy Peierls Swap Identity (N=1, k=0) ===
+{
+  "cov_exact": 0.033584400191,
+  "disconn_swap_residual": 4.756937031780151e-18,
+  "conn_match_error": 3.469446951953614e-16,
+  "pairs_checked": 262144
+}
+
+=== Exact Heat-Bath Spectrum & Rayleigh Bound (N=1, k=0) ===
+{
+  "beta=0.5": {
+    "annihilation_residual": 5.577332673133793e-16,
+    "lambda_1": -1.0508452323546742e-15,
+    "lambda_2": 0.1714381754,
+    "rayleigh_1D": 0.7017297794,
+    "upper_bd": 5.5582136513
+  },
+  "beta=1.0": {
+    "annihilation_residual": 6.385308101413133e-15,
+    "lambda_1": 5.898059818321144e-16,
+    "lambda_2": 0.031032627,
+    "rayleigh_1D": 0.1377630566,
+    "upper_bd": 1.6047939557
+  },
+  "beta=2.0": {
+    "annihilation_residual": 7.612439493592149e-14,
+    "lambda_1": -1.8992066334821923e-15,
+    "lambda_2": 0.0005881863,
+    "rayleigh_1D": 0.0026809927,
+    "upper_bd": 0.0360766559
+  }
+}
+
+=== Quantum Dominance Lemma Verification (non-symmetric, non-commuting k_X) ===
+{
+  "kX_leak_out_of_Hdiag": 0.594921,
+  "kX_imag_norm": 1.445125,
+  "kX_noncomm_with_H0HB": 0.214966,
+  "tfd_residual": 3.876535518363254e-17,
+  "max_ratio_lhs_over_rhs": 0.297304
+}
+
+=== Finite-Volume Poincare Comparison Verification ===
+{
+  "max_ratio_alpha_over_exp8betaX": 0.01154738,
+  "cases_checked": 9
+}
+
+=== |TFD> Local-Observable Factorization Check ===
+{
+  "factorization_err": 1.471060955164917e-15,
+  "max_abs_gA": 1.325516,
+  "bound_g": 34.694237
+}
+
+=== Corollary 4 M-Block Orthonormal Subspace Check ===
+{
+  "M=2": {
+    "dim_subspace": 3,
+    "gram_err": 3.710666373156793e-16
+  },
+  "M=3": {
+    "dim_subspace": 7,
+    "gram_err": 6.007918877416747e-16
+  }
+}
+
+{"problem": "PC-12926", "status": "PASS", "beta": 50, "thm1_exp_decay_rate": 28, "thm2_gap_upper_formula": "exp(220 - 46*N) for N >= 10", "thm3_fr_r1_N_below_1": 41, "thm3_exp_ql_N30000_log10": -10.12, "thm3_powerlaw_alpha6_N1e10_log10": -2.6, "comb_N1_exhaustive": 512, "comb_adv_checked": 27, "comb_rand_bd_checked": 61, "dom_max_ratio": 0.297304, "poinc_max_ratio": 0.01154738}
